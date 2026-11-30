@@ -354,6 +354,31 @@
             "url": "https://github.com/Daviddevlinux/labdock/releases/download/avd2026-2-lab-04/avd2026-2-lab-04.zip"
           },
           "readme": "/labs/avd-2026-2/lab-04-paralelismo-escalabilidade-primos/README.md"
+        },
+        {
+          "slug": "lab-05-planejamento-capacidade-web",
+          "nome": "Lab 05 — Planejamento de Capacidade de um Serviço Web",
+          "objetivo": "Use leis operacionais e simulação para planejar a capacidade de um serviço web.",
+          "descricao": "Caracterize um trace de requisições, desenvolva um simulador de eventos discretos e avalie alternativas de capacidade para suportar 50% de aumento da demanda.",
+          "nivel": "Avançado",
+          "duracao": "120 min",
+          "ferramentas": ["Python 3", "Docker", "CSV"],
+          "objetivos": [
+            "Caracterizar o perfil de chegadas e as demandas de serviço de um trace",
+            "Modelar duas camadas em série com filas FIFO e verificar o simulador com leis operacionais",
+            "Analisar utilização, vazão, filas e a cauda dos tempos de resposta",
+            "Comparar configurações e recomendar capacidade para atender à meta de 300 ms"
+          ],
+          "professor": {
+            "nome": "Profa. Raquel Vigolvino Lopes",
+            "departamento": "Departamento de Ciências Exatas (DCX) · UFPB",
+            "iniciais": "RVL"
+          },
+          "download": {
+            "arquivo": "avd2026-2-lab-05.zip",
+            "url": "releases/avd2026-2-lab-05.zip"
+          },
+          "readme": "/labs/avd-2026-2/lab-05-planejamento-capacidade-web/README.md"
         }
       ]
     }

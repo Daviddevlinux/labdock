@@ -1,0 +1,4 @@
+id,chegada_ms,tipo,frontend_ms,backend_ms
+1,0,consulta,4,10
+2,1,busca,3,5
+3,5,consulta,2,1
